@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/streaming/:tmdbId", "destination": "/api/streaming/:tmdbId" },
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
